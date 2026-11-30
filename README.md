@@ -92,28 +92,6 @@ The board uses the following symbols:
 - `F` is a flagged cell.
 - `*` represents a mine shown at the end of the game.
 
-## Running the Windows GUI Version
-
-The graphical version uses the native Windows API and must be compiled on Windows with a Windows C compiler such as LLVM Clang.
-
-From Command Prompt, open the project folder:
-
-```cmd
-cd /d "C:\Users\macho\OneDrive\Desktop\Minesweeper-Remake-main"
-```
-
-Compile the GUI version with:
-
-```cmd
-"C:\Program Files\LLVM\bin\clang.exe" -D_CRT_SECURE_NO_WARNINGS -O2 gui.c input.c board.c game.c -Xlinker /SUBSYSTEM:WINDOWS -luser32 -lgdi32 -o minesweeper_gui.exe
-```
-
-Run it with:
-
-```cmd
-minesweeper_gui.exe
-```
-
 ## Project Files
 
 - `main.c`: Entry point for the command-line version.
