@@ -114,14 +114,6 @@ Run it with:
 minesweeper_gui.exe
 ```
 
-## Playing the Windows GUI Version
-
-- Left-click a cell to reveal it.
-- Right-click a cell to flag or unflag it.
-- Select Small, Medium, or Large to start a new board.
-- Select Restart to restart the current difficulty.
-- The window title shows the number of flags remaining and the game status.
-
 ## Project Files
 
 - `main.c`: Entry point for the command-line version.
