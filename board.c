@@ -1,5 +1,10 @@
 #include "board.h"
 
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+
 void board_init(struct Board *b, enum Difficulty d)
 {
     memset(b->cells, 0, sizeof(b->cells));
