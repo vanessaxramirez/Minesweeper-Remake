@@ -1,6 +1,5 @@
-// #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+#ifndef BOARD_H
+#define BOARD_H
 
 // can't set as int, will cause error in struct
 #define MAX_SIZE 24
@@ -44,3 +43,5 @@ void count_adjacent(struct Board *b);
 
 // Prints the board. If reveal_all is nonzero, shows every mine (for game over).
 void display_board(const struct Board *b, int reveal_all);
+
+#endif
