@@ -7,7 +7,6 @@ This project is a remake of the classic Minesweeper game written in C. The goal 
 The project includes:
 
 - A command-line version using `main.c`.
-- A Windows graphical version using `gui.c`.
 - Separate files for the board, game rules, and input handling.
 
 ## How the Game Works
