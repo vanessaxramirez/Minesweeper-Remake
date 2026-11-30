@@ -44,16 +44,16 @@ Make sure GCC is installed. Compile the program with:
 gcc -Wall -Wextra -o minesweeper main.c input.c board.c game.c
 ```
 
-Run the game with:
-
-```bash
-./minesweeper
-```
-
-You can also use the Makefile:
+Makefile:
 
 ```bash
 make
+./main
+```
+
+Run the game with:
+
+```bash
 ./main
 ```
 
@@ -94,7 +94,6 @@ The board uses the following symbols:
 ## Project Files
 
 - `main.c`: Entry point for the command-line version.
-- `gui.c`: Entry point and Windows GUI code.
 - `board.c` and `board.h`: Board creation, mine placement, adjacent-mine counts, and drawing data.
 - `game.c` and `game.h`: Revealing cells, flagging cells, win detection, and loss detection.
 - `input.c` and `input.h`: Command-line input and move validation.
